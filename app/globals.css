@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: #0b0d12;
+  color: #e5e7eb;
+}
+
+.focus-ring:focus { outline: 2px solid #7ee787; outline-offset: 2px; }
